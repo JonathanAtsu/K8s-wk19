@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: my-configmap
+data:
+  port_number: "8080"
+  evn: "development"
+  hostname: "localhost"
+  log_level: "info"
+  max_connections: "100"
+  team: "devops"
